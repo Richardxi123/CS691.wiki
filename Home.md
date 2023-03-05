@@ -2,7 +2,7 @@ Welcome to the CS691/2---Capstone-Project wiki!
 
 Sprint 1 - Wiki (CS691)
 
-# An unnamed Project
+# Tank-Tank Shooting
 This yet-to-be-named game project plans to finish the game with 2D horizontal boards and introduce ML technology.
 
 # Team member
